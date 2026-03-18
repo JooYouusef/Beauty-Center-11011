@@ -1,0 +1,24 @@
+{
+  "name": "روابط التواصل",
+  "short_name": "روابط",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#3a0815",
+  "theme_color": "#5b1020",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./image1.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "./image1.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
